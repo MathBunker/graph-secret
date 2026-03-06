@@ -99,4 +99,4 @@ def display_node_data(data):
     return info_text, image_src
 
 if __name__ == '__main__':
-    app.run(host='0.0.0.0', port=8050)
+    app.run(host='0.0.0.0', port=10000)
