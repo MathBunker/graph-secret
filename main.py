@@ -33,7 +33,7 @@ def process_pdf(pdf_path):
 # (3) AI 분석을 통한 연관성 연결
 def analyze_and_build_graph(page_texts):
     print("AI 모델로 페이지 간 기하학적 연관성을 분석한다...")
-    model = SentenceTransformer('paraphrase-multilingual-MiniLM-L12-v2')
+    model = SentenceTransformer('paraphrase-multilingual-MiniLM-L12-v2', device='cpu')
     embeddings = model.encode(page_texts)
     
     similarity_matrix = cosine_similarity(embeddings)
